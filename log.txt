@@ -1,49 +1,48 @@
-2026-12-19 22:24:17,739 INFO retrieve chart metadata
-2026-12-19 22:24:18,091 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_ASXX_Assistant_FC000.gif
-2026-12-19 22:24:18,663 INFO 200
-2026-12-19 22:24:18,663 INFO Success: written docs/charts/2026-12-19T12:00:00Z_forecastperiod_0.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_ASXX_Assistant_FC000.gif
-2026-12-19 22:24:18,664 INFO retrieve chart metadata
-2026-12-19 22:24:18,830 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_FSXX_FC012.gif
-2026-12-19 22:24:19,489 INFO 200
-2026-12-19 22:24:19,490 INFO Success: written docs/charts/2026-12-20T00:00:00Z_forecastperiod_12.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_FSXX_FC012.gif
-2026-12-19 22:24:19,491 INFO retrieve chart metadata
-2026-12-19 22:24:19,527 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_FSXX_FC024.gif
-2026-12-19 22:24:20,104 INFO 200
-2026-12-19 22:24:20,104 INFO Success: written docs/charts/2026-12-20T12:00:00Z_forecastperiod_24.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_FSXX_FC024.gif
-2026-12-19 22:24:20,105 INFO retrieve chart metadata
-2026-12-19 22:24:20,216 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC036.gif
-2026-12-19 22:24:20,807 INFO 200
-2026-12-19 22:24:20,808 INFO Success: written docs/charts/2026-12-21T00:00:00Z_forecastperiod_36.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC036.gif
-2026-12-19 22:24:20,809 INFO retrieve chart metadata
-2026-12-19 22:24:20,847 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC048.gif
-2026-12-19 22:24:21,505 INFO 200
-2026-12-19 22:24:21,506 INFO Success: written docs/charts/2026-12-21T12:00:00Z_forecastperiod_48.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC048.gif
-2026-12-19 22:24:21,507 INFO retrieve chart metadata
-2026-12-19 22:24:21,546 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC060.gif
-2026-12-19 22:24:21,886 INFO 200
-2026-12-19 22:24:21,886 INFO Success: written docs/charts/2026-12-22T00:00:00Z_forecastperiod_60.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC060.gif
-2026-12-19 22:24:21,887 INFO retrieve chart metadata
-2026-12-19 22:24:21,911 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC072.gif
-2026-12-19 22:24:22,209 INFO 200
-2026-12-19 22:24:22,209 INFO Success: written docs/charts/2026-12-22T12:00:00Z_forecastperiod_72.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC072.gif
-2026-12-19 22:24:22,210 INFO retrieve chart metadata
-2026-12-19 22:24:22,311 ERROR Failed request for forecast period 84: Forecast period, 084hrs, not found
-2026-12-19 22:24:22,312 INFO File docs/charts/2026-12-22T12:00:00Z_forecastperiod_72.gif already exists
-2026-12-19 22:24:22,312 INFO Forecast 84 does not exist since None is None
-2026-12-19 22:24:22,312 INFO retrieve chart metadata
-2026-12-19 22:24:22,356 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC096.gif
-2026-12-19 22:24:22,602 INFO 200
-2026-12-19 22:24:22,602 INFO Success: written docs/charts/2026-12-23T12:00:00Z_forecastperiod_96.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC096.gif
-2026-12-19 22:24:22,603 INFO retrieve chart metadata
-2026-12-19 22:24:22,710 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC120.gif
-2026-12-19 22:24:23,274 INFO 200
-2026-12-19 22:24:23,274 INFO Success: written docs/charts/2026-12-24T12:00:00Z_forecastperiod_120.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-19T1200/1200_MEDIUM_RANGE_FC120.gif
-2026-12-19 22:24:23,276 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_0.gif -> docs/charts/archive
-2026-12-19 22:24:23,276 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_96.gif -> docs/charts/archive
-2026-12-19 22:24:23,276 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_72.gif -> docs/charts/archive
-2026-12-19 22:24:23,276 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_84.gif -> docs/charts/archive
-2026-12-19 22:24:23,277 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_60.gif -> docs/charts/archive
-2026-12-19 22:24:23,277 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_48.gif -> docs/charts/archive
-2026-12-19 22:24:23,277 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_36.gif -> docs/charts/archive
-2026-12-19 22:24:23,277 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_24.gif -> docs/charts/archive
-2026-12-19 22:24:23,277 INFO Moved: docs/charts/2026-12-18T12:00:00Z_forecastperiod_120.gif -> docs/charts/archive
+2026-12-20 13:39:28,094 INFO retrieve chart metadata
+2026-12-20 13:39:28,559 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_ASXX_Assistant_FC000.gif
+2026-12-20 13:39:29,137 INFO 200
+2026-12-20 13:39:29,137 INFO Success: written docs/charts/2026-12-20T00:00:00Z_forecastperiod_0.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_ASXX_Assistant_FC000.gif
+2026-12-20 13:39:29,138 INFO retrieve chart metadata
+2026-12-20 13:39:29,225 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_FSXX_FC012.gif
+2026-12-20 13:39:29,584 INFO 200
+2026-12-20 13:39:29,584 INFO Success: written docs/charts/2026-12-20T12:00:00Z_forecastperiod_12.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_FSXX_FC012.gif
+2026-12-20 13:39:29,585 INFO retrieve chart metadata
+2026-12-20 13:39:29,703 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_FSXX_FC024.gif
+2026-12-20 13:39:30,593 INFO 200
+2026-12-20 13:39:30,593 INFO Success: written docs/charts/2026-12-21T00:00:00Z_forecastperiod_24.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_FSXX_FC024.gif
+2026-12-20 13:39:30,594 INFO retrieve chart metadata
+2026-12-20 13:39:30,659 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC036.gif
+2026-12-20 13:39:31,186 INFO 200
+2026-12-20 13:39:31,186 INFO Success: written docs/charts/2026-12-21T12:00:00Z_forecastperiod_36.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC036.gif
+2026-12-20 13:39:31,187 INFO retrieve chart metadata
+2026-12-20 13:39:31,404 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC048.gif
+2026-12-20 13:39:32,084 INFO 200
+2026-12-20 13:39:32,084 INFO Success: written docs/charts/2026-12-22T00:00:00Z_forecastperiod_48.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC048.gif
+2026-12-20 13:39:32,085 INFO retrieve chart metadata
+2026-12-20 13:39:32,151 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC060.gif
+2026-12-20 13:39:32,673 INFO 200
+2026-12-20 13:39:32,673 INFO Success: written docs/charts/2026-12-22T12:00:00Z_forecastperiod_60.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC060.gif
+2026-12-20 13:39:32,674 INFO retrieve chart metadata
+2026-12-20 13:39:32,736 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC072.gif
+2026-12-20 13:39:33,293 INFO 200
+2026-12-20 13:39:33,293 INFO Success: written docs/charts/2026-12-23T00:00:00Z_forecastperiod_72.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC072.gif
+2026-12-20 13:39:33,294 INFO retrieve chart metadata
+2026-12-20 13:39:33,363 INFO retrieve chart: https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC084.gif
+2026-12-20 13:39:33,882 INFO 200
+2026-12-20 13:39:33,883 INFO Success: written docs/charts/2026-12-23T12:00:00Z_forecastperiod_84.gif from https://data.consumer-digital.api.metoffice.gov.uk/v1/surface-pressure/bw/2026-12-20T0000/0000_MEDIUM_RANGE_FC084.gif
+2026-12-20 13:39:33,884 INFO retrieve chart metadata
+2026-12-20 13:39:33,941 ERROR Failed request for forecast period 96: Forecast period, 096hrs, not found
+2026-12-20 13:39:33,942 INFO File docs/charts/2026-12-23T12:00:00Z_forecastperiod_84.gif already exists
+2026-12-20 13:39:33,942 INFO Forecast 96 does not exist since None is None
+2026-12-20 13:39:33,942 INFO retrieve chart metadata
+2026-12-20 13:39:34,081 ERROR Failed request for forecast period 120: Forecast period, 120hrs, not found
+2026-12-20 13:39:34,082 INFO File docs/charts/2026-12-23T12:00:00Z_forecastperiod_84.gif already exists
+2026-12-20 13:39:34,082 INFO Forecast 120 does not exist since None is None
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T12:00:00Z_forecastperiod_12.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T12:00:00Z_forecastperiod_0.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_72.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_60.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_48.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_36.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_24.gif -> docs/charts/archive
+2026-12-20 13:39:34,083 INFO Moved: docs/charts/2026-12-19T00:00:00Z_forecastperiod_12.gif -> docs/charts/archive
