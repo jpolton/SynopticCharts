@@ -1,5 +1,46 @@
 [
   {
+    "issued": "2026-12-31T19:30:28Z",
+    "products": [
+      {
+        "target_date": "2026-12-31T12:00:00Z",
+        "forecast_lead": 0
+      },
+      {
+        "target_date": "2027-01-01T00:00:00Z",
+        "forecast_lead": 12
+      },
+      {
+        "target_date": "2027-01-01T12:00:00Z",
+        "forecast_lead": 24
+      },
+      {
+        "target_date": "2027-01-02T00:00:00Z",
+        "forecast_lead": 36
+      },
+      {
+        "target_date": "2027-01-02T12:00:00Z",
+        "forecast_lead": 48
+      },
+      {
+        "target_date": "2027-01-03T00:00:00Z",
+        "forecast_lead": 60
+      },
+      {
+        "target_date": "2027-01-03T12:00:00Z",
+        "forecast_lead": 72
+      },
+      {
+        "target_date": "2027-01-04T12:00:00Z",
+        "forecast_lead": 96
+      },
+      {
+        "target_date": "2027-01-05T12:00:00Z",
+        "forecast_lead": 120
+      }
+    ]
+  },
+  {
     "issued": "2026-12-31T07:30:28Z",
     "products": [
       {
@@ -189,47 +230,6 @@
       {
         "target_date": "2027-01-01T12:00:00Z",
         "forecast_lead": 84
-      }
-    ]
-  },
-  {
-    "issued": "2026-12-28T19:30:28Z",
-    "products": [
-      {
-        "target_date": "2026-12-28T12:00:00Z",
-        "forecast_lead": 0
-      },
-      {
-        "target_date": "2026-12-29T00:00:00Z",
-        "forecast_lead": 12
-      },
-      {
-        "target_date": "2026-12-29T12:00:00Z",
-        "forecast_lead": 24
-      },
-      {
-        "target_date": "2026-12-30T00:00:00Z",
-        "forecast_lead": 36
-      },
-      {
-        "target_date": "2026-12-30T12:00:00Z",
-        "forecast_lead": 48
-      },
-      {
-        "target_date": "2026-12-31T00:00:00Z",
-        "forecast_lead": 60
-      },
-      {
-        "target_date": "2026-12-31T12:00:00Z",
-        "forecast_lead": 72
-      },
-      {
-        "target_date": "2027-01-01T12:00:00Z",
-        "forecast_lead": 96
-      },
-      {
-        "target_date": "2027-01-02T12:00:00Z",
-        "forecast_lead": 120
       }
     ]
   }
